@@ -1,0 +1,1 @@
+{"description":"The Router's Alibi — one comedic line as a WiFi router's excuse for dropping the connection at the worst possible moment.","license":"MIT","main":"main.ts","name":"router-alibi-entry","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
